@@ -1,0 +1,1320 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="ot5" name="5. Beranda">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot5_2" value="Wireframe 5 - Beranda Orang Tua" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_4" value="Jumat, 27 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="90" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_5" value="Halo, Bunda" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="106" width="200" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_6" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="254" y="96" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_7" value="Notif" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=9;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="336" y="94" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_8" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="84" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_9" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="150" width="312" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="140" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_11" value="AP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=13;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="163" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_12" value="Nama Anak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="134" y="166" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_13" value="Usia 3 tahun · Masuk 07.35" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="134" y="188" width="170" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_14" value="Hadir" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="304" y="176" width="60" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_15" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="236" width="98" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_16" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="152" y="226" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_17" value="Sarapan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="74" y="246" width="78" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_18" value="Habis" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="74" y="266" width="78" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_19" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="171" y="236" width="98" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_20" value="BAB" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="181" y="246" width="78" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_21" value="1 kali" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="181" y="266" width="78" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_22" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="278" y="236" width="98" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_23" value="Susu" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="288" y="246" width="78" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_24" value="200 ml" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="288" y="266" width="78" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_25" value="Momen hari ini" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="326" width="180" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_26" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="234" y="316" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_27" value="Lihat semua" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="276" y="326" width="100" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_28" value="Foto" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="350" width="200" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_29" value="Foto" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="272" y="350" width="104" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_30" value="+2" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E8E8E8;strokeColor=#999999;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="272" y="402" width="104" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_31" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="458" width="312" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_32" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="448" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_33" value="Kegiatan hari ini" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="78" y="464" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_34" value="Mewarnai dan menyusun lego" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="482" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_35" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="526" width="312" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_36" value="7" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="516" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_37" value="Biaya Kegiatan · Bulanan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="534" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_38" value="Rp 700.000 · Jatuh tempo 1 Des" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="556" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_39" value="Bayar" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="298" y="542" width="66" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_40" value="Kehadiran" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="604" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_41" value="8" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="204" y="594" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_42" value="Laporan" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="226" y="604" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_43" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#BBBBBB;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="700" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_44" value="9" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="690" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_45" value="Beranda" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="704" width="70" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_46" value="Aktivitas" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="142" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_47" value="Tagihan" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="220" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_48" value="Profil" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="298" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot5_49" value="&lt;b&gt;Keterangan elemen (ringkasan hari ini)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Sapaan dan tanggal hari ini&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Tombol notifikasi, membuka layar Notifikasi&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Kartu anak: nama, usia, jam masuk, dan status kehadiran hari ini; ketuk untuk membuka Anak Saya&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Ringkasan aktivitas hari ini: sarapan, BAB, minum susu&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Foto dan video kegiatan hari ini; Lihat semua membuka layar Aktivitas&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Kegiatan hari ini&lt;br&gt;&lt;b&gt;7.&lt;/b&gt; Kartu tagihan aktif dengan tombol Bayar menuju layar Pembayaran&lt;br&gt;&lt;b&gt;8.&lt;/b&gt; Pintasan ke Log Kehadiran dan Laporan Perkembangan&lt;br&gt;&lt;b&gt;9.&lt;/b&gt; Navigasi bawah: Beranda, Aktivitas, Tagihan, Profil" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="406" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot6" name="6. Daftar Anak">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot6_2" value="Wireframe 6 - Daftar Anak dan Status Pendaftaran" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_6" value="Anak Saya" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_8" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="140" width="312" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_9" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="130" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_10" value="AP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="152" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_11" value="Nama Anak 1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="134" y="156" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_12" value="Usia 3 tahun" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="134" y="178" width="160" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_13" value="Disetujui" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="296" y="164" width="72" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_14" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="358" y="154" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_15" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="224" width="312" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_16" value="AP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="236" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_17" value="Nama Anak 2" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="134" y="240" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_18" value="Usia 3 tahun" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="134" y="262" width="160" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_19" value="Menunggu" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="296" y="248" width="72" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_20" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="308" width="312" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_21" value="AP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="320" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_22" value="Nama Anak 3" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="134" y="324" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_23" value="Usia 3 tahun" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="134" y="346" width="160" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_24" value="Ditolak" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="296" y="332" width="72" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_25" value="+ Daftarkan Anak" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="404" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_26" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="394" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot6_27" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Status Pendaftaran)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali ke Beranda&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Daftar anak milik Orang Tua; ketuk kartu untuk membuka Detail Status Pendaftaran&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Status pendaftaran: Menunggu, Disetujui, atau Ditolak&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Tombol menuju Form Pendaftaran Anak" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot7" name="7. Form Pendaftaran Anak">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot7_2" value="Wireframe 7 - Form Pendaftaran Anak" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_6" value="Pendaftaran Anak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_8" value="Nama anak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="128" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_9" value="Masukkan nama anak" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="146" width="312" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="136" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_11" value="Tanggal lahir" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="190" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_12" value="dd/mm/yyyy" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="208" width="312" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_13" value="▾" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="208" width="20" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_14" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="198" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_15" value="Jenis kelamin" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="252" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_16" value="Pilih" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="270" width="312" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_17" value="▾" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="270" width="20" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_18" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="260" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_19" value="Nama wali" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="314" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_20" value="Terisi otomatis dari akun" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#F0F0F0;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="332" width="312" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_21" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="322" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_22" value="Paket layanan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="376" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_23" value="Pilih paket (sesuai usia)" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="394" width="312" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_24" value="▾" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="394" width="20" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_25" value="7" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="384" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_26" value="Dokumen pendukung" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="440" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_27" value="+ Unggah&lt;br&gt;Foto KK" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#AAAAAA;fontSize=11;fontColor=#555555;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="460" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_28" value="8" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="204" y="450" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_29" value="+ Unggah&lt;br&gt;Akta kelahiran" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#AAAAAA;fontSize=11;fontColor=#555555;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="226" y="460" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_30" value="9" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="450" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_31" value="Format JPG/PNG, maksimal 2 MB per file" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="548" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_32" value="Kirim Pendaftaran" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="580" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_33" value="10" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="570" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot7_34" value="&lt;b&gt;Keterangan elemen (Use case: Mendaftarkan Anak, Mengunggah Foto KK dan Akta)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Kolom nama anak&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Kolom tanggal lahir&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Pilihan jenis kelamin&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Nama wali, terisi otomatis dari akun dan tidak dapat diubah&lt;br&gt;&lt;b&gt;7.&lt;/b&gt; Pilihan paket layanan dan tarif sesuai kelompok usia&lt;br&gt;&lt;b&gt;8.&lt;/b&gt; Unggah foto Kartu Keluarga&lt;br&gt;&lt;b&gt;9.&lt;/b&gt; Unggah akta kelahiran&lt;br&gt;&lt;b&gt;10.&lt;/b&gt; Tombol Kirim Pendaftaran; data disimpan dengan status menunggu" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot8" name="8. Detail Status Pendaftaran">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot8_2" value="Wireframe 8 - Detail Status Pendaftaran" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_6" value="Status Pendaftaran" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_8" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="312" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_9" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_10" value="AP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="141" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_11" value="Nama Anak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="134" y="146" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_12" value="Usia 3 tahun" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="134" y="168" width="160" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_13" value="Ditolak" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="296" y="154" width="72" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_14" value="Tahapan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="216" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_15" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="206" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_16" value="✓" style="ellipse;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontSize=12;fontColor=#FFFFFF;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="70" y="244" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_17" value="Pendaftaran dikirim" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="108" y="242" width="260" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_18" value="25 Nov 2026" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="108" y="260" width="260" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_19" value="" style="endArrow=none;html=1;strokeColor=#888888;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="83" y="270" as="sourcePoint" />
+            <mxPoint x="83" y="298" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ot8_20" value="✓" style="ellipse;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontSize=12;fontColor=#FFFFFF;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="70" y="298" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_21" value="Diperiksa Kepala Pengasuh" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="108" y="296" width="260" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_22" value="26 Nov 2026" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="108" y="314" width="260" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_23" value="" style="endArrow=none;html=1;strokeColor=#888888;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="83" y="324" as="sourcePoint" />
+            <mxPoint x="83" y="352" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ot8_24" value="!" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontSize=12;fontColor=#333333;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="70" y="352" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_25" value="Keputusan: ditolak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="108" y="350" width="260" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_26" value="Perlu perbaikan data" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="108" y="368" width="260" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_27" value="Catatan Kepala Pengasuh" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="414" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_28" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="434" width="312" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_29" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="424" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_30" value="Foto KK kurang jelas, mohon unggah ulang." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="76" y="442" width="290" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_31" value="Perbaiki Data" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="524" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_32" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="514" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_33" value="Kembali ke Beranda" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="580" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_34" value="7" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="570" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot8_35" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Status Pendaftaran)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Data singkat anak dan status saat ini&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Tahapan pendaftaran: dikirim, diperiksa, keputusan&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Catatan dari Kepala Pengasuh (muncul jika ditolak)&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Tombol Perbaiki Data, kembali ke form (hanya jika ditolak)&lt;br&gt;&lt;b&gt;7.&lt;/b&gt; Tombol kembali ke Beranda" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="338" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot9" name="9. Aktivitas Hari Ini">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot9_2" value="Wireframe 9 - Aktivitas Hari Ini" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_4" value="Aktivitas" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="312" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_6" value="Hari ini" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="152" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="206" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_8" value="Riwayat" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="224" y="130" width="152" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_9" value="Nama Anak" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="176" width="312" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_10" value="▾" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="176" width="20" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_11" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="166" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_12" value="Jumat, 27 November 2026" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="222" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_13" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="244" width="312" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_14" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="234" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_18" value="Sarapan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="90" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_19" value="Habis" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="250" width="206" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_20" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="285" as="sourcePoint" />
+            <mxPoint x="360" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ot9_21" value="BAB" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="288" width="90" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_22" value="1 kali" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="288" width="206" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_23" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="323" as="sourcePoint" />
+            <mxPoint x="360" y="323" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ot9_24" value="Susu" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="326" width="90" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_25" value="200 ml" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="326" width="206" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_26" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="361" as="sourcePoint" />
+            <mxPoint x="360" y="361" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ot9_27" value="Kegiatan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="364" width="90" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_28" value="Mewarnai dan menyusun lego" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="364" width="206" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_29" value="Foto/video kegiatan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="414" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_30" value="Foto" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="436" width="96" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_31" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="150" y="426" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_32" value="Foto" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="168" y="436" width="96" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_33" value="Foto" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="272" y="436" width="104" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_34" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#BBBBBB;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="700" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_35" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="690" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_36" value="Beranda" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_37" value="Aktivitas" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="146" y="704" width="70" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_38" value="Tagihan" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="220" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_39" value="Profil" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="298" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot9_40" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Aktivitas Anak)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Tab Hari ini dan Riwayat; Riwayat membuka layar Riwayat Aktivitas&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Pemilih anak (jika lebih dari satu anak)&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Catatan aktivitas hari ini: sarapan, BAB, minum susu, kegiatan pembelajaran&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Foto dan video kegiatan; ketuk untuk memperbesar&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Navigasi bawah" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="304" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot10" name="10. Riwayat Aktivitas">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot10_2" value="Wireframe 10 - Riwayat Aktivitas" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_4" value="Aktivitas" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="312" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_6" value="Hari ini" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="152" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_7" value="Riwayat" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="224" y="130" width="152" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_8" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_9" value="Hari" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="176" width="96" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_10" value="Minggu" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="172" y="176" width="96" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_11" value="Bulan" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="176" width="96" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_12" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="166" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_13" value="‹    23 – 29 Nov 2026    ›" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="216" width="312" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_14" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="206" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_15" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="262" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_16" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="252" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_17" value="Jumat, 27 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="270" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_18" value="Sarapan Habis · Susu 200 ml" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="290" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_19" value="3 foto · Mewarnai" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="306" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_20" value="›" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="282" width="22" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_21" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="338" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_22" value="Kamis, 26 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="346" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_23" value="Sarapan Habis · Susu 200 ml" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="366" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_24" value="3 foto · Mewarnai" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="382" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_25" value="›" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="358" width="22" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_26" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="414" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_27" value="Rabu, 25 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="422" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_28" value="Sarapan Habis · Susu 200 ml" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="442" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_29" value="3 foto · Mewarnai" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="458" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_30" value="›" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="434" width="22" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_31" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="490" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_32" value="Selasa, 24 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="498" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_33" value="Sarapan Habis · Susu 200 ml" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="518" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_34" value="3 foto · Mewarnai" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="534" width="240" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_35" value="›" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="510" width="22" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_36" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#BBBBBB;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="700" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_37" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="690" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_38" value="Beranda" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_39" value="Aktivitas" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="146" y="704" width="70" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_40" value="Tagihan" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="220" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_41" value="Profil" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="298" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot10_42" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Riwayat)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Tab Riwayat aktif&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Filter periode: Hari, Minggu, Bulan&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Pemilih rentang tanggal (sebelumnya dan berikutnya)&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Ringkasan per hari; ketuk untuk membuka rincian seperti layar Aktivitas Hari Ini&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Navigasi bawah" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="304" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot11" name="11. Log Kehadiran">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot11_2" value="Wireframe 11 - Log Kehadiran" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_6" value="Log Kehadiran" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_8" value="Nama Anak" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="312" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_9" value="▾" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="130" width="20" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_11" value="‹    November 2026    ›" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="176" width="312" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_12" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="166" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_13" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="222" width="98" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_14" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="152" y="212" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_15" value="Hadir" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="74" y="230" width="78" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_16" value="18 hari" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="74" y="250" width="78" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_17" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="171" y="222" width="98" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_18" value="Tepat waktu" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="181" y="230" width="78" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_19" value="17 kali" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="181" y="250" width="78" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_20" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="278" y="222" width="98" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_21" value="Terlambat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="288" y="230" width="78" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_22" value="1 kali" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="288" y="250" width="78" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_23" value="Riwayat kehadiran" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="294" width="312" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_24" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="316" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_25" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="306" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_26" value="Jum, 27 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="76" y="322" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_27" value="Masuk 07.35  ·  Jemput 16.45" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="76" y="342" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_28" value="Tepat waktu" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="282" y="329" width="86" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_29" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="374" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_30" value="Kam, 26 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="76" y="380" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_31" value="Masuk 07.40  ·  Jemput 16.30" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="76" y="400" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_32" value="Tepat waktu" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="282" y="387" width="86" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_33" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="432" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_34" value="Rab, 25 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="76" y="438" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_35" value="Masuk 07.30  ·  Jemput 17.20" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="76" y="458" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_36" value="Terlambat" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#BBBBBB;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="282" y="445" width="86" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_37" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="490" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_38" value="Sel, 24 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="76" y="496" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_39" value="Masuk 07.45  ·  Jemput 16.50" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="76" y="516" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_40" value="Tepat waktu" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="282" y="503" width="86" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_41" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="548" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_42" value="Sen, 23 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="76" y="554" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_43" value="Masuk 07.35  ·  Jemput 16.40" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="76" y="574" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_44" value="Tepat waktu" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="282" y="561" width="86" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_45" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="606" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_46" value="Jum, 20 Nov" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="76" y="612" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_47" value="Masuk 07.30  ·  Jemput 16.55" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="76" y="632" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_48" value="Tepat waktu" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="282" y="619" width="86" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot11_49" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Log Kehadiran)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Pemilih anak&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Pemilih bulan&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Ringkasan: jumlah hadir, tepat waktu, terlambat&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Daftar kehadiran per hari: jam dititipkan, jam dijemput, status penjemputan (tepat waktu atau terlambat setelah 17.00)" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="304" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot12" name="12. Tagihan">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot12_2" value="Wireframe 12 - Daftar Tagihan" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_4" value="Tagihan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="312" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_6" value="Belum lunas" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="152" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="206" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_8" value="Lunas" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="224" y="130" width="152" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_9" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="182" width="312" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="172" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_11" value="Biaya Kegiatan · Des 2026" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="192" width="190" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_12" value="Nama Anak · Paket Bulanan (≥ 1 Thn)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="212" width="220" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_13" value="Rp 700.000" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="232" width="160" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_14" value="Jatuh tempo 1 Desember" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="262" width="190" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_15" value="Belum lunas" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EDEDED;strokeColor=#BBBBBB;fontColor=#333333;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="276" y="192" width="92" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_16" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="358" y="182" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_17" value="Bayar" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="298" y="250" width="70" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_18" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="358" y="240" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_19" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="304" width="312" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_20" value="Biaya Pendaftaran" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="314" width="190" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_21" value="Nama Anak · Paket Bulanan (≥ 1 Thn)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="334" width="220" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_22" value="Rp 250.000" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="354" width="160" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_23" value="Jatuh tempo 1 November" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="78" y="384" width="190" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_24" value="Lewat tempo" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#BBBBBB;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="276" y="314" width="92" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_25" value="Bayar" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="298" y="372" width="70" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_26" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="428" width="312" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_27" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="418" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_28" value="Pengingat: Tagihan Biaya Kegiatan dibayar pada hari pertama masuk (1 Desember)." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="76" y="436" width="290" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_29" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#BBBBBB;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="700" width="312" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_30" value="7" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="690" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_31" value="Beranda" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_32" value="Aktivitas" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="142" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_33" value="Tagihan" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="224" y="704" width="70" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_34" value="Profil" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="298" y="704" width="78" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ot12_35" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Tagihan)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Tab Belum lunas dan Lunas&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Kartu tagihan: jenis tagihan (pendaftaran/kegiatan), periode, anak, paket, total, jatuh tempo&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Status tagihan&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Tombol Bayar, membuka layar Pembayaran&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Pengingat jatuh tempo di dalam aplikasi&lt;br&gt;&lt;b&gt;7.&lt;/b&gt; Navigasi bawah" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="338" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot13" name="13. Pembayaran">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot13_2" value="Wireframe 13 - Pembayaran Online" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_6" value="Pembayaran" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_8" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="312" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_9" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_10" value="Anak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="138" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_11" value="Nama Anak" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="138" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_12" value="Jenis / Paket" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="168" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_13" value="Kegiatan · Bulanan (≥ 1 Thn)" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="168" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_14" value="Periode" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="198" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_15" value="Desember 2026" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="198" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_16" value="Jatuh tempo" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="80" y="228" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_17" value="1 Desember 2026" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="228" width="170" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_18" value="" style="endArrow=none;html=1;strokeColor=#BBBBBB;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="262" as="sourcePoint" />
+            <mxPoint x="360" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ot13_19" value="Total" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="270" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_20" value="Rp 700.000" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="270" width="180" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_21" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="260" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_22" value="Metode pembayaran tersedia (Midtrans)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="322" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_23" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="312" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_24" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="344" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_25" value="●" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontSize=8;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="357" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_26" value="Virtual Account Bank" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="104" y="352" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_27" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="396" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_28" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontSize=8;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="409" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_29" value="E-Wallet" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="104" y="404" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_30" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="448" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_31" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontSize=8;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="461" width="18" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_32" value="QRIS" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="104" y="456" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_33" value="Anda akan diarahkan ke halaman Midtrans (Sandbox). Status tagihan diperbarui otomatis setelah pembayaran." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="508" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_34" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="498" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_35" value="Bayar Sekarang" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="564" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_36" value="7" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="554" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot13_37" value="&lt;b&gt;Keterangan elemen (Use case: Membayar Tagihan Online)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Rincian tagihan (anak, jenis tagihan &amp;amp; paket sesuai usia, periode, jatuh tempo)&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Total yang harus dibayar&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Daftar metode pembayaran yang didukung Midtrans&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Informasi pengalihan ke Midtrans (Sandbox) dan pembaruan status otomatis&lt;br&gt;&lt;b&gt;7.&lt;/b&gt; Tombol Bayar Sekarang: membuat transaksi Snap dan membuka halaman Midtrans" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="338" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot14" name="14. Laporan Perkembangan">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot14_2" value="Wireframe 14 - Laporan Perkembangan Semester" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_6" value="Laporan Perkembangan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_8" value="Semester Ganjil 2026" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="130" width="312" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_9" value="▾" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="346" y="130" width="20" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_11" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="176" width="312" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_12" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="166" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_13" value="AP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=11;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="74" y="182" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_14" value="Nama Anak" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="124" y="184" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_15" value="Usia 3 tahun" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="124" y="204" width="200" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_16" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="240" width="312" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_17" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="230" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_18" value="Motorik halus" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="246" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_19" value="Mampu memegang pensil dan menggambar." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="78" y="268" width="284" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_20" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="310" width="312" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_21" value="Motorik kasar" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="316" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_22" value="Mampu berlari dan menyeimbangkan tubuh." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="78" y="338" width="284" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_23" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="380" width="312" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_24" value="Bahasa dan bicara" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="386" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_25" value="Mampu menceritakan kembali dongeng." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="78" y="408" width="284" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_26" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="450" width="312" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_27" value="Sosialisasi dan kemandirian" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="456" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_28" value="Mulai makan dan minum sendiri." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="78" y="478" width="284" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_29" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="520" width="312" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_30" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="510" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_31" value="Kesimpulan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="526" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_32" value="Perkembangan sesuai usia." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="78" y="548" width="284" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_33" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="590" width="312" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_34" value="Saran" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="596" width="280" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_35" value="Lakukan stimulasi sesuai usia anak." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="78" y="618" width="284" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot14_36" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Laporan Perkembangan)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Pemilih semester&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Data singkat anak&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Hasil penilaian per aspek: motorik halus, motorik kasar, bahasa dan bicara, sosialisasi dan kemandirian&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Kesimpulan dan saran dari Kepala Pengasuh" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="304" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ot15" name="15. Notifikasi">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ot15_2" value="Wireframe 15 - Notifikasi" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="82" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_6" value="Notifikasi" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="93" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="83" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_8" value="Tandai semua dibaca" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="236" y="130" width="140" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_9" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="120" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_10" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="160" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_11" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="150" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_12" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="176" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_13" value="Pengingat tagihan" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="168" width="180" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_14" value="Tagihan Desember jatuh tempo 5 Desember" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="120" y="188" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_15" value="08.00" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="310" y="168" width="56" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_16" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#333333;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="352" y="198" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_17" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="236" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_18" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="252" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_19" value="Aktivitas baru" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="244" width="180" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_20" value="Aktivitas hari ini sudah dicatat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="120" y="264" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_21" value="11.30" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="310" y="244" width="56" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_22" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#333333;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="352" y="274" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_23" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="312" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_24" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="302" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_25" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="328" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_26" value="Pendaftaran disetujui" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="320" width="180" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_27" value="Pendaftaran Nama Anak telah disetujui" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="120" y="340" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_28" value="Kemarin" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="310" y="320" width="56" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_29" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;fontSize=11;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="388" width="312" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_30" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#999999;fontSize=12;fontColor=#555555;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="76" y="404" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_31" value="Laporan semester" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="396" width="180" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_32" value="Laporan perkembangan sudah tersedia" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="120" y="416" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_33" value="25 Nov" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=10;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="310" y="396" width="56" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ot15_34" value="&lt;b&gt;Keterangan elemen (Use case: Melihat Notifikasi dan Pengingat Pembayaran)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Tombol Tandai semua dibaca&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Notifikasi belum dibaca (latar abu muda dan titik); ketuk membuka layar terkait&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Notifikasi sudah dibaca" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="460" height="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

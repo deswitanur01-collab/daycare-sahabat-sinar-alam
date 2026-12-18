@@ -1,0 +1,307 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="ui1" name="1. Splash">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ui1_2" value="Wireframe 1 - Splash (layar sambutan)" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_4" value="" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="172" y="220" width="96" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="258" y="210" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_6" value="Logo" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="172" y="220" width="96" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_7" value="Sahabat Sinar Alam" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="332" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_8" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="340" y="322" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_9" value="Tumbuh bersama, di bawah sinar yang hangat" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="70" y="366" width="300" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="360" y="356" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_11" value="Ilustrasi balok dan tunas" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="110" y="430" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_12" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="320" y="420" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_13" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#E0E0E0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="650" width="140" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_14" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="280" y="640" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_15" value="" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#777777;strokeColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="150" y="650" width="70" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_16" value="Memuat..." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="150" y="664" width="140" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui1_17" value="&lt;b&gt;Keterangan elemen&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Logo aplikasi&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Nama aplikasi&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Tagline daycare&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Ilustrasi balok dan tunas&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Indikator memuat, tampil 2-3 detik lalu pindah ke Login" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="440" height="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ui2" name="2. Login">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ui2_2" value="Wireframe 2 - Login" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_4" value="Ilustrasi header" style="shape=mxgraph.mockup.graphics.simpleIcon;strokeColor=#999999;fillColor=#E8E8E8;whiteSpace=wrap;html=1;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="94" width="312" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="84" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_6" value="Selamat datang kembali" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=18;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="258" width="312" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="248" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_8" value="Tumbuh bersama, di bawah sinar yang hangat." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="286" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_9" value="Email" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="322" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_10" value="Masukkan email" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="340" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_11" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="330" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_12" value="Kata sandi" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="396" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_13" value="Masukkan kata sandi" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="414" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_14" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="404" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_15" value="Lihat" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="316" y="426" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_16" value="Masuk" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="486" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_17" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="476" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_18" value="Belum punya akun? &lt;b&gt;Daftar sekarang&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="552" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_19" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="542" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui2_20" value="&lt;b&gt;Keterangan elemen (Use case: Login)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Ilustrasi header&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul dan tagline&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Kolom email&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Kolom kata sandi, tombol Lihat untuk menampilkan atau menyembunyikan sandi&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Tombol Masuk, memverifikasi akun lalu membuka beranda sesuai peran&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Tautan menuju layar Registrasi" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="440" height="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ui3" name="3. Registrasi">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ui3_2" value="Wireframe 3 - Registrasi Akun Orang Tua" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_4" value="←" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="94" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_5" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="84" y="84" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_6" value="Buat Akun Orang Tua" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="95" width="276" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_7" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="85" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_8" value="Nama lengkap" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="140" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_9" value="Masukkan nama lengkap" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="158" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_10" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="148" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_11" value="Email" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="208" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_12" value="nama@email.com" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="226" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_13" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="216" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_14" value="Nomor HP" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="276" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_15" value="08xxxxxxxxxx" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="294" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_16" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="284" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_17" value="Alamat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="344" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_18" value="Alamat lengkap" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="362" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_19" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="352" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_20" value="Kata sandi" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="412" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_21" value="Minimal 8 karakter" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="430" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_22" value="7" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="420" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_23" value="Konfirmasi kata sandi" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="64" y="480" width="312" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_24" value="Ulangi kata sandi" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BBBBBB;align=left;spacingLeft=12;fontSize=12;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="64" y="498" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_25" value="8" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="488" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_26" value="Daftar" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="562" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_27" value="9" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="552" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_28" value="Sudah punya akun? &lt;b&gt;Masuk&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="64" y="620" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_29" value="10" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="610" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui3_30" value="&lt;b&gt;Keterangan elemen (Use case: Registrasi Akun)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Tombol kembali ke Login&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Judul layar&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Kolom nama lengkap&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Kolom email&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Kolom nomor HP&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Kolom alamat&lt;br&gt;&lt;b&gt;7.&lt;/b&gt; Kolom kata sandi&lt;br&gt;&lt;b&gt;8.&lt;/b&gt; Kolom konfirmasi kata sandi&lt;br&gt;&lt;b&gt;9.&lt;/b&gt; Tombol Daftar, memvalidasi data lalu menyimpan akun&lt;br&gt;&lt;b&gt;10.&lt;/b&gt; Tautan menuju Login" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="440" height="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ui4" name="4. Profil">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ui4_2" value="Wireframe 4 - Profil" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_3" value="" style="rounded=1;arcSize=7;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_4" value="Profil" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="92" width="312" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_5" value="Foto" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#888888;fontSize=13;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="170" y="136" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_6" value="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="260" y="126" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_7" value="Nama Pengguna" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="248" width="312" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_8" value="2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="238" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_9" value="Orang Tua / Kepala Pengasuh" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#777777;" vertex="1" parent="1">
+          <mxGeometry x="64" y="274" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_10" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#DDDDDD;" vertex="1" parent="1">
+          <mxGeometry x="64" y="314" width="312" height="192" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_11" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="304" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_12" value="Email" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="80" y="326" width="280" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_13" value="nama@email.com" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="344" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_14" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="376" as="sourcePoint" />
+            <mxPoint x="360" y="376" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ui4_15" value="Nomor HP" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="80" y="386" width="280" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_16" value="08xxxxxxxxxx" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="404" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_17" value="" style="endArrow=none;html=1;strokeColor=#DDDDDD;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="436" as="sourcePoint" />
+            <mxPoint x="360" y="436" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ui4_18" value="Alamat" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="80" y="446" width="280" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_19" value="Alamat lengkap" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="464" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_20" value="Ubah Profil" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="524" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_21" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="514" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_22" value="Ubah Kata Sandi" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;fontColor=#333333;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="580" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_23" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="570" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_24" value="Keluar" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#555555;strokeColor=#555555;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="636" width="312" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_25" value="6" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;fontStyle=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="366" y="626" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ui4_26" value="&lt;b&gt;Keterangan elemen (Use case: Mengelola Profil dan Kata Sandi)&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; Foto profil&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Nama dan peran pengguna&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Data akun: email, nomor HP, alamat (alamat hanya untuk Orang Tua)&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; Tombol Ubah Profil&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Tombol Ubah Kata Sandi&lt;br&gt;&lt;b&gt;6.&lt;/b&gt; Tombol Keluar" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#CCCCCC;align=left;verticalAlign=top;spacing=14;fontSize=13;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="440" height="280" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

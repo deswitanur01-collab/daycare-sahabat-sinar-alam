@@ -1,0 +1,107 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="arch-daycare" name="Arsitektur Sistem">
+    <mxGraphModel dx="1500" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="Arsitektur Sistem Informasi Layanan Penitipan Anak (Daycare) Sahabat Sinar Alam" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;">
+          <mxGeometry x="40" y="20" width="1100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z_client" parent="1" vertex="1" value="Client Layer (Perangkat Mobile Android)" style="swimlane;whiteSpace=wrap;html=1;startSize=36;collapsible=0;fontStyle=1;fontSize=13;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#f8fbff;">
+          <mxGeometry x="40" y="70" width="300" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ortu" parent="1" vertex="1" value="&lt;b&gt;Aplikasi Mobile (Flutter)&lt;/b&gt;&lt;br&gt;&lt;b&gt;Peran: Orang Tua&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;• Registrasi Akun &amp;amp; Pendaftaran Anak&lt;br&gt;• Pantau Kehadiran &amp;amp; Aktivitas Harian&lt;br&gt;• Riwayat (Harian, Mingguan, Bulanan)&lt;br&gt;• Laporan Perkembangan Semester&lt;br&gt;• Tagihan, Pembayaran &amp;amp; Notifikasi" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#6c8ebf;strokeWidth=1.5;">
+          <mxGeometry x="62" y="130" width="256" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="c_pengasuh" parent="1" vertex="1" value="&lt;b&gt;Aplikasi Mobile (Flutter)&lt;/b&gt;&lt;br&gt;&lt;b&gt;Peran: Kepala Pengasuh (Admin)&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;• Verifikasi Pendaftaran &amp;amp; Data Anak&lt;br&gt;• Catat Kehadiran (Titip &amp;amp; Jemput)&lt;br&gt;• Input Sarapan, BAB, Susu &amp;amp; Kegiatan&lt;br&gt;• Unggah Foto &amp;amp; Video Kegiatan&lt;br&gt;• Kelola Paket, Tagihan &amp;amp; Laporan" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#6c8ebf;strokeWidth=1.5;">
+          <mxGeometry x="62" y="400" width="256" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="z_server" parent="1" vertex="1" value="Application Server Layer (Backend Laravel)" style="swimlane;whiteSpace=wrap;html=1;startSize=36;collapsible=0;fontStyle=1;fontSize=13;strokeWidth=2;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#f9fcf8;">
+          <mxGeometry x="510" y="70" width="360" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="s_api" parent="1" vertex="1" value="&lt;b&gt;REST API Controller (/api/v1)&lt;/b&gt;&lt;br&gt;Autentikasi Token (Laravel Sanctum)&lt;br&gt;&amp;amp; Kontrol Hak Akses Peran (RBAC)" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontSize=11;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.5;">
+          <mxGeometry x="540" y="130" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="s_service" parent="1" vertex="1" value="&lt;b&gt;Service Layer &amp;amp; Eloquent ORM&lt;/b&gt;&lt;br&gt;Validasi Data, Pendaftaran, Kehadiran,&lt;br&gt;Aktivitas Harian, Tagihan, Pengingat,&lt;br&gt;&amp;amp; Laporan Perkembangan Semester" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontSize=11;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.5;">
+          <mxGeometry x="540" y="255" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s_midtrans" parent="1" vertex="1" value="&lt;b&gt;Midtrans Integration Service&lt;/b&gt;&lt;br&gt;Pembuatan Transaksi Snap &amp;amp;&lt;br&gt;Verifikasi Webhook Signature (SHA-512)" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontSize=11;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.5;">
+          <mxGeometry x="540" y="400" width="300" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="s_storage" parent="1" vertex="1" value="&lt;b&gt;Penyimpanan Berkas Server (Storage)&lt;/b&gt;&lt;br&gt;Foto KK, Akta Kelahiran,&lt;br&gt;Foto &amp;amp; Video Kegiatan Anak" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fontSize=11;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.5;">
+          <mxGeometry x="540" y="530" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="z_db" parent="1" vertex="1" value="Database Layer" style="swimlane;whiteSpace=wrap;html=1;startSize=36;collapsible=0;fontStyle=1;fontSize=13;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#fffdf5;">
+          <mxGeometry x="1030" y="70" width="320" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="db_mysql" parent="1" vertex="1" value="&lt;b&gt;Basis Data MySQL&lt;/b&gt;&lt;br&gt;(daycare_sahabat_sinar_alam)&lt;br&gt;&lt;br&gt;Data Pengguna, Anak, Paket,&lt;br&gt;Kehadiran, Aktivitas, Tagihan,&lt;br&gt;Pembayaran &amp;amp; Laporan" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fontSize=11;fillColor=#ffffff;strokeColor=#d6b656;strokeWidth=1.5;">
+          <mxGeometry x="1070" y="125" width="240" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="z_pg" parent="1" vertex="1" value="Layanan Eksternal (Payment Gateway)" style="swimlane;whiteSpace=wrap;html=1;startSize=36;collapsible=0;fontStyle=1;fontSize=13;strokeWidth=2;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#fffaf5;">
+          <mxGeometry x="1030" y="390" width="320" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="pg_midtrans" parent="1" vertex="1" value="&lt;b&gt;Midtrans Payment Gateway&lt;/b&gt;&lt;br&gt;&lt;b&gt;(Mode Uji Coba / Sandbox)&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;• Midtrans Snap API&lt;br&gt;• Simulasi Pembayaran QRIS,&lt;br&gt;&amp;nbsp;&amp;nbsp;Virtual Account &amp;amp; E-Wallet&lt;br&gt;• HTTP Notification (Webhook)" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=1.5;">
+          <mxGeometry x="1055" y="450" width="270" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_int1" parent="1" edge="1" source="s_api" target="s_service" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.3;strokeColor=#555555;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_int2" parent="1" edge="1" source="s_service" target="s_midtrans" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.3;strokeColor=#555555;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_int3" parent="1" edge="1" source="s_service" target="s_storage" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.3;strokeColor=#555555;exitX=1;exitY=0.75;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="858" y="338" />
+              <mxPoint x="858" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_c1" parent="1" edge="1" source="c_ortu" target="s_api" value="HTTP/HTTPS Request &amp;amp; Response&lt;br&gt;(JSON + Token)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.6;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c2" parent="1" edge="1" source="c_pengasuh" target="s_api" value="HTTP/HTTPS (JSON &amp;amp;&lt;br&gt;Multipart Dokumen/Media)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.6;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0;entryY=0.85;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="460" />
+              <mxPoint x="425" y="206" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_db" parent="1" edge="1" source="s_service" target="db_mysql" value="Query &amp;amp; Hasil Data&lt;br&gt;(SQL / Eloquent)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.6;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="282" />
+              <mxPoint x="950" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pg1" parent="1" edge="1" source="s_midtrans" target="pg_midtrans" value="1. Request Snap Token&lt;br&gt;(HTTPS POST)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeWidth=1.6;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;entryX=0;entryY=0.2;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="428" />
+              <mxPoint x="945" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pg2" parent="1" edge="1" source="pg_midtrans" target="s_midtrans" value="3. Webhook Status Transaksi&lt;br&gt;(Callback JSON)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeWidth=1.6;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;exitX=0;exitY=0.65;entryX=1;entryY=0.8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="580" />
+              <mxPoint x="945" y="476" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pg3" parent="1" edge="1" source="c_ortu" target="pg_midtrans" value="2. Halaman Pembayaran Snap Midtrans Sandbox (Simulasi QRIS / Virtual Account / E-Wallet)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeWidth=1.6;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;exitX=0;exitY=0.8;entryX=0.5;entryY=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="306" />
+              <mxPoint x="20" y="740" />
+              <mxPoint x="1190" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
